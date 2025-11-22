@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LlamadasAsincronos", "LlamadasAsincronos\LlamadasAsincronos.csproj", "{714C09BD-69E6-42A4-B152-442501E22515}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{714C09BD-69E6-42A4-B152-442501E22515}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{714C09BD-69E6-42A4-B152-442501E22515}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{714C09BD-69E6-42A4-B152-442501E22515}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{714C09BD-69E6-42A4-B152-442501E22515}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7AC46E23-3501-44CE-B337-5A23E25A6323}
+	EndGlobalSection
+EndGlobal
